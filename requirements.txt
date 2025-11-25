@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+deep-translator
+pyngrok
+openpyxl
+
+
+
+
+
+
+
+
+
